@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Registration Form</title>
+  <script src="js/select.js"></script>
+</head>
+
+<body>
+  <center>
+    <h1>Registration</h1>
+    <hr>
+    <label for="userChoice">Select your choice:</label>     
+    <br>
+    <input type="text" id="userChoice" placeholder="Type: username, email, etc..">
+
+    <button onclick="addField()">+ADD</button>
+    <hr>
+    <div id="dynamic-fields"></div>
+    <p id="pError" style="font-weight: bold; height: 20px;"></p>
+
+    <button onclick="saveData()">Save</button>
+  </center>
+
+
+</body>
+
+</html>
